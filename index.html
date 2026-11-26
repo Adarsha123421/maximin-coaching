@@ -1,1 +1,2351 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maximin Coaching Centre | Best +2 Arts Coaching in Baripada</title>
+
+<meta name="description" content="Maximin Coaching Centre, Baripada, Odisha. Quality coaching for +2 First Year and Second Year Arts students. Concept-focused teaching, approachable faculty and CHSE Odisha Board preparation.">
+
+<meta name="theme-color" content="#101f38">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===================================
+   GLOBAL SETTINGS
+=================================== */
+
+:root {
+    --navy: #101f38;
+    --navy-light: #1a3152;
+    --gold: #d6ad62;
+    --gold-light: #f6eddb;
+    --white: #ffffff;
+    --background: #f6f8fb;
+    --text: #253247;
+    --muted: #718096;
+    --border: #e5eaf1;
+    --green: #168b54;
+
+    --heading: 'Plus Jakarta Sans', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--body);
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 95px 0;
+}
+
+.section-label {
+    color: #a67a31;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-family: var(--heading);
+    font-size: clamp(30px, 4vw, 43px);
+    color: var(--navy);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 590px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.section-heading {
+    margin-bottom: 48px;
+}
+
+/* ===================================
+   NAVIGATION
+=================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--navy);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-family: var(--heading);
+    font-weight: 800;
+    font-size: 21px;
+    border: 1px solid var(--gold);
+}
+
+.brand-name {
+    font-family: var(--heading);
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.3;
+}
+
+.brand-sub {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 700;
+    color: #46546a;
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    color: #bd9146;
+}
+
+.nav-cta {
+    padding: 12px 19px;
+    border-radius: 7px;
+    background: var(--navy);
+    color: white !important;
+    transition: .25s;
+}
+
+.nav-cta:hover {
+    background: var(--navy-light);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 27px;
+    color: var(--navy);
+    cursor: pointer;
+}
+
+/* ===================================
+   HERO
+=================================== */
+
+.hero {
+    background:
+    radial-gradient(circle at 80% 20%, rgba(214,173,98,.12), transparent 35%),
+    linear-gradient(115deg, #101f38, #172d4a);
+
+    color: white;
+    padding: 75px 0 85px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(214,173,98,.4);
+    background: rgba(214,173,98,.09);
+    padding: 8px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #f1d9ac;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(37px, 5vw, 57px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: #c4cfdd;
+    font-size: 16px;
+    max-width: 530px;
+    margin-bottom: 27px;
+}
+
+.hero-rating {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 30px;
+}
+
+.stars {
+    color: #f4bd50;
+    letter-spacing: 2px;
+    font-size: 17px;
+}
+
+.rating-text {
+    font-size: 13px;
+    color: #d4dce7;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 15px 23px;
+    border-radius: 7px;
+    font-weight: 800;
+    font-size: 14px;
+    transition: .25s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-whatsapp {
+    background: #19a763;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background: #128650;
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,.4);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.hero-image-wrapper {
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 5px solid rgba(255,255,255,.09);
+    box-shadow: 0 25px 60px rgba(0,0,0,.3);
+}
+
+.hero-image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(16,31,56,.9);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 9px;
+    padding: 15px 18px;
+    color: white;
+}
+
+.hero-image-caption strong {
+    display: block;
+    font-family: var(--heading);
+    font-size: 15px;
+}
+
+.hero-image-caption span {
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+/* ===================================
+   TRUST BAR
+=================================== */
+
+.trust-bar {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 27px 0;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trust-item {
+    text-align: center;
+    border-right: 1px solid var(--border);
+}
+
+.trust-item:last-child {
+    border: none;
+}
+
+.trust-item h3 {
+    font-family: var(--heading);
+    font-size: 24px;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+.trust-item p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* ===================================
+   ABOUT
+=================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-visual {
+    background: var(--background);
+    border-radius: 15px;
+    padding: 40px;
+    border: 1px solid var(--border);
+}
+
+.about-visual-box {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 40px 30px;
+    color: white;
+    text-align: center;
+}
+
+.about-visual-box .big-plus {
+    font-family: var(--heading);
+    font-size: 75px;
+    color: var(--gold);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.about-visual-box h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+}
+
+.about-visual-box p {
+    color: #c5d0df;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.about-points {
+    margin-top: 25px;
+    display: grid;
+    gap: 13px;
+}
+
+.about-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    color: #45546a;
+}
+
+.check-icon {
+    color: #168b54;
+    font-weight: 900;
+    font-size: 17px;
+}
+
+/* ===================================
+   COURSES
+=================================== */
+
+.courses {
+    background: var(--background);
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(16,31,56,.07);
+}
+
+.course-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--gold-light);
+    color: #9c702b;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.course-card h3 {
+    font-family: var(--heading);
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 9px;
+}
+
+.course-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.course-tag {
+    display: inline-block;
+    margin-top: 18px;
+    background: #f1f4f8;
+    padding: 6px 11px;
+    border-radius: 5px;
+    color: #56657a;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* ===================================
+   WHY CHOOSE US
+=================================== */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.why-card {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .3s;
+    background: white;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16,31,56,.06);
+}
+
+.why-number {
+    font-family: var(--heading);
+    color: var(--gold);
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.why-card h3 {
+    font-family: var(--heading);
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ===================================
+   FACULTY
+=================================== */
+
+.faculty {
+    background: var(--background);
+}
+
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.faculty-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+.faculty-photo {
+    width: 105px;
+    height: 105px;
+    flex-shrink: 0;
+    background: #eef1f5;
+    border: 1px dashed #b7c0cc;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: #8995a5;
+    font-size: 12px;
+    text-align: center;
+}
+
+.faculty-info h3 {
+    color: var(--navy);
+    font-family: var(--heading);
+    font-size: 19px;
+}
+
+.faculty-info p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* ===================================
+   STUDENT FEEDBACK
+=================================== */
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.review-card {
+    background: white;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.review-stars {
+    color: #e9ac3d;
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.review-card h3 {
+    color: var(--navy);
+    font-family: var(--heading);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.review-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.review-note {
+    margin-top: 25px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* ===================================
+   GALLERY
+=================================== */
+
+.gallery {
+    background: var(--background);
+}
+
+.gallery-empty {
+    min-height: 170px;
+    border: 2px dashed #d3dce7;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.gallery-empty strong {
+    display: block;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+/* ===================================
+   WHATSAPP ENQUIRY
+=================================== */
+
+.enquiry {
+    background: var(--navy);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.enquiry-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.enquiry-text h2 {
+    font-family: var(--heading);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.enquiry-text h2 span {
+    color: var(--gold);
+}
+
+.enquiry-text p {
+    color: #c1cddd;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.enquiry-points {
+    display: grid;
+    gap: 12px;
+    color: #dce4ee;
+    font-size: 14px;
+}
+
+.enquiry-form {
+    background: white;
+    color: var(--text);
+    padding: 35px;
+    border-radius: 13px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.enquiry-form h3 {
+    font-family: var(--heading);
+    color: var(--navy);
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 7px;
+    color: #344258;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dce2ea;
+    border-radius: 7px;
+    outline: none;
+    color: var(--text);
+    background: white;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(214,173,98,.12);
+}
+
+.submit-btn {
+    width: 100%;
+    border: none;
+    background: #168b54;
+    color: white;
+    padding: 15px;
+    border-radius: 7px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.submit-btn:hover {
+    background: #107647;
+}
+
+/* ===================================
+   LOCATION
+=================================== */
+
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.contact-info {
+    display: grid;
+    gap: 17px;
+}
+
+.contact-card {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 20px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.contact-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--gold-light);
+    color: #9c702b;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.contact-card h4 {
+    color: var(--navy);
+    font-family: var(--heading);
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.contact-card p,
+.contact-card a {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contact-card a:hover {
+    color: #a67a31;
+}
+
+.map-container {
+    min-height: 410px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 410px;
+    border: 0;
+}
+
+/* ===================================
+   FINAL CTA
+=================================== */
+
+.final-cta {
+    background: var(--gold-light);
+    padding: 65px 0;
+    text-align: center;
+}
+
+.final-cta h2 {
+    font-family: var(--heading);
+    font-size: clamp(26px, 4vw, 37px);
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.final-cta p {
+    color: #687487;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.footer {
+    background: #0b172a;
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 40px;
+}
+
+.footer h3 {
+    font-family: var(--heading);
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.footer p,
+.footer a {
+    font-size: 13px;
+    color: #aab7c8;
+}
+
+.footer-links {
+    display: grid;
+    gap: 9px;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 20px;
+    text-align: center;
+    color: #8492a5;
+    font-size: 12px;
+}
+
+/* ===================================
+   FLOATING WHATSAPP
+=================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 23px;
+    width: 57px;
+    height: 57px;
+    background: #19a763;
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.22);
+    z-index: 999;
+    transition: .25s;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.08);
+    background: #128650;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+@media(max-width: 950px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero-grid {
+        gap: 30px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .enquiry-grid {
+        gap: 35px;
+    }
+
+}
+
+@media(max-width: 760px) {
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .nav-inner {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5%;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 5px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links .nav-cta {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .enquiry-grid,
+    .location-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        gap: 35px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+    .trust-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .course-grid,
+    .why-grid,
+    .faculty-grid,
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual {
+        padding: 20px;
+    }
+
+    .faculty-card {
+        padding: 20px;
+    }
+
+    .enquiry-form {
+        padding: 25px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media(max-width: 420px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .brand-sub {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 240px;
+    }
+
+    .trust-item h3 {
+        font-size: 21px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid > div:first-child {
+        grid-column: auto;
+    }
+
+    .floating-whatsapp {
+        bottom: 18px;
+        right: 16px;
+        width: 53px;
+        height: 53px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===================================
+     NAVIGATION
+=================================== -->
+
+<header class="navbar">
+
+    <div class="container nav-inner">
+
+        <a href="#home" class="brand">
+
+            <div class="brand-logo">M</div>
+
+            <div>
+                <div class="brand-name">
+                    MAXIMIN
+                </div>
+
+                <div class="brand-sub">
+                    Coaching Centre
+                </div>
+            </div>
+
+        </a>
+
+        <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#faculty">Faculty</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+
+            <a href="#enquiry" class="nav-cta">
+                Enquire Now
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ===================================
+     HERO SECTION
+=================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                ★ 5.0 GOOGLE RATING
+                &nbsp; | &nbsp;
+                BARIPADA, ODISHA
+            </div>
+
+            <h1>
+                Build Your Future With
+                <span>+2 Arts</span>
+                Excellence.
+            </h1>
+
+            <p class="hero-description">
+
+                A supportive learning environment for +2 First Year
+                and Second Year Arts students. Strengthen your concepts,
+                understand your subjects and prepare confidently for
+                CHSE Odisha Board examinations.
+
+            </p>
+
+            <div class="hero-rating">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="rating-text">
+                    5.0 Stars · 129+ Google Reviews
+                </div>
+
+            </div>
+
+            <div class="hero-buttons">
+
+                <a href="https://wa.me/917008196510?text=Hello%20Maximin%20Coaching%20Centre,%20I%20would%20like%20to%20enquire%20about%20+2%20Arts%20admissions%20and%20batch%20timings."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-whatsapp">
+
+                    ☎ Enquire on WhatsApp
+
+                </a>
+
+                <a href="tel:+917008196510"
+                class="btn btn-outline">
+
+                    Call Now →
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image-wrapper">
+
+            <!-- REPLACE hero.jpg WITH YOUR ACTUAL IMAGE -->
+
+            <img
+            src="images/hero.jpg"
+            alt="Maximin Coaching Centre in Baripada"
+            class="hero-image">
+
+            <div class="hero-image-caption">
+
+                <strong>Maximin Coaching Centre</strong>
+
+                <span>
+                    Dedicated to +2 Arts education in Baripada
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     TRUST BAR
+=================================== -->
+
+<section class="trust-bar">
+
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+
+            <h3>5.0 ★</h3>
+            <p>Google Rating</p>
+
+        </div>
+
+        <div class="trust-item">
+
+            <h3>129+</h3>
+            <p>Google Reviews</p>
+
+        </div>
+
+        <div class="trust-item">
+
+            <h3>135+</h3>
+            <p>Justdial Ratings</p>
+
+        </div>
+
+        <div class="trust-item">
+
+            <h3>+2 Arts</h3>
+            <p>Specialised Coaching</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     ABOUT SECTION
+=================================== -->
+
+<section class="section" id="about">
+
+    <div class="container about-grid">
+
+        <div>
+
+            <div class="section-label">
+                ABOUT MAXIMIN
+            </div>
+
+            <h2 class="section-title">
+                A Better Approach to Learning.
+            </h2>
+
+            <p class="section-description">
+
+                At Maximin Coaching Centre, learning goes beyond
+                memorising textbooks. The focus is on understanding
+                concepts, exploring different reference materials
+                and building a strong academic foundation.
+
+            </p>
+
+            <p class="section-description">
+
+                Whether you are a local student or new to Baripada,
+                our aim is to provide a friendly and welcoming
+                environment where you can learn comfortably
+                and ask questions without hesitation.
+
+            </p>
+
+            <div class="about-points">
+
+                <div class="about-point">
+                    <span class="check-icon">✓</span>
+                    Concept-focused teaching methodology
+                </div>
+
+                <div class="about-point">
+                    <span class="check-icon">✓</span>
+                    Multiple reference books for better understanding
+                </div>
+
+                <div class="about-point">
+                    <span class="check-icon">✓</span>
+                    Supportive faculty and doubt-clearing approach
+                </div>
+
+                <div class="about-point">
+                    <span class="check-icon">✓</span>
+                    Focus on CHSE Odisha Board preparation
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-visual">
+
+            <div class="about-visual-box">
+
+                <div class="big-plus">+2</div>
+
+                <h3>Arts Education</h3>
+
+                <p>
+                    Learn with understanding.
+                    Prepare with confidence.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     COURSES
+=================================== -->
+
+<section class="section courses" id="courses">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                OUR PROGRAMMES
+            </div>
+
+            <h2 class="section-title">
+                Coaching Programmes
+            </h2>
+
+            <p class="section-description">
+                Academic support designed for higher secondary
+                Arts students following the CHSE Odisha curriculum.
+            </p>
+
+        </div>
+
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <div class="course-icon">01</div>
+
+                <h3>+2 First Year Arts</h3>
+
+                <p>
+                    Develop a strong foundation in your Arts subjects
+                    with concept-focused teaching and academic guidance.
+                </p>
+
+                <span class="course-tag">
+                    CHSE ODISHA
+                </span>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <div class="course-icon">02</div>
+
+                <h3>+2 Second Year Arts</h3>
+
+                <p>
+                    Strengthen subject understanding and prepare
+                    for your CHSE Odisha Board examinations
+                    with focused academic support.
+                </p>
+
+                <span class="course-tag">
+                    BOARD EXAM PREPARATION
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     WHY CHOOSE US
+=================================== -->
+
+<section class="section" id="why-us">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                THE MAXIMIN ADVANTAGE
+            </div>
+
+            <h2 class="section-title">
+                Why Students Choose Us
+            </h2>
+
+            <p class="section-description">
+                An approach to education that puts understanding,
+                guidance and student comfort first.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-number">01</div>
+
+                <h3>Multi-Reference Book Approach</h3>
+
+                <p>
+                    Instead of depending on just one textbook,
+                    teaching incorporates multiple reference books
+                    to help students explore concepts from different
+                    perspectives.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">02</div>
+
+                <h3>Approachable Faculty</h3>
+
+                <p>
+                    Learn in an environment where students can
+                    comfortably interact with teachers, clarify
+                    doubts and improve their understanding.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">03</div>
+
+                <h3>Board Exam Focus</h3>
+
+                <p>
+                    Academic guidance centred around +2 Arts
+                    subjects and preparation for CHSE Odisha
+                    Board examinations.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     FACULTY
+=================================== -->
+
+<section class="section faculty" id="faculty">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                OUR EDUCATORS
+            </div>
+
+            <h2 class="section-title">
+                Meet Our Faculty
+            </h2>
+
+            <p class="section-description">
+                Dedicated educators who help students learn,
+                understand and grow academically.
+            </p>
+
+        </div>
+
+
+        <div class="faculty-grid">
+
+            <div class="faculty-card">
+
+                <!-- FACULTY PHOTO SPACE -->
+
+                <div class="faculty-photo">
+                    Photo
+                    Coming Soon
+                </div>
+
+                <div class="faculty-info">
+
+                    <h3>Tunu Sir</h3>
+
+                    <p>
+                        Faculty · +2 Arts
+                    </p>
+
+                    <p>
+                        Appreciated by students for approachable
+                        teaching and academic guidance.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faculty-card">
+
+                <!-- FACULTY PHOTO SPACE -->
+
+                <div class="faculty-photo">
+                    Photo
+                    Coming Soon
+                </div>
+
+                <div class="faculty-info">
+
+                    <h3>Haripada Sir</h3>
+
+                    <p>
+                        Faculty · +2 Arts
+                    </p>
+
+                    <p>
+                        Known among students for clear explanations
+                        and a supportive teaching approach.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     STUDENT FEEDBACK
+=================================== -->
+
+<section class="section" id="reviews">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                STUDENT EXPERIENCE
+            </div>
+
+            <h2 class="section-title">
+                What Students Appreciate
+            </h2>
+
+            <p class="section-description">
+                Student feedback highlights the teaching approach,
+                faculty interaction and welcoming atmosphere.
+            </p>
+
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <div class="review-card">
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <h3>Approachable Teaching</h3>
+
+                <p>
+                    Tunu Sir is appreciated by students for
+                    being approachable and making it comfortable
+                    to ask questions and clear doubts.
+                </p>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <h3>Clear Explanations</h3>
+
+                <p>
+                    Haripada Sir receives positive feedback
+                    for clear teaching and helping students
+                    understand their subjects.
+                </p>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
+                <h3>Welcoming Environment</h3>
+
+                <p>
+                    Students appreciate a friendly atmosphere
+                    where even those new to Baripada can
+                    feel comfortable during their learning journey.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="review-note">
+            These are summaries of the feedback themes provided
+            by the institute, not verbatim student quotations.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     GALLERY
+=================================== -->
+
+<section class="section gallery" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                OUR CAMPUS
+            </div>
+
+            <h2 class="section-title">
+                Explore Maximin Coaching Centre
+            </h2>
+
+            <p class="section-description">
+                A glimpse into the learning environment
+                and activities at our institute.
+            </p>
+
+        </div>
+
+
+        <!--
+        GALLERY IMAGE SPACE
+
+        When ready, replace the empty gallery area
+        with your actual institute photographs.
+
+        Example:
+
+        <div class="gallery-grid">
+            <img src="images/gallery-1.jpg" alt="Coaching centre">
+        </div>
+        -->
+
+        <div class="gallery-empty">
+
+            <div>
+
+                <strong>Campus Gallery</strong>
+
+                Institute photographs will be added here.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     WHATSAPP ENQUIRY FORM
+=================================== -->
+
+<section class="section enquiry" id="enquiry">
+
+    <div class="container enquiry-grid">
+
+        <div class="enquiry-text">
+
+            <div class="section-label">
+                ADMISSIONS & ENQUIRIES
+            </div>
+
+            <h2>
+                Take the First Step Towards
+                <span>Better Learning.</span>
+            </h2>
+
+            <p>
+                Interested in joining Maximin Coaching Centre?
+                Share your details and our team can assist you
+                with admission enquiries and batch information.
+            </p>
+
+            <div class="enquiry-points">
+
+                <div>✓ +2 First Year Arts</div>
+
+                <div>✓ +2 Second Year Arts</div>
+
+                <div>✓ Admission and batch enquiries</div>
+
+                <div>✓ Direct WhatsApp communication</div>
+
+            </div>
+
+        </div>
+
+
+        <form class="enquiry-form" id="whatsappForm">
+
+            <h3>Enquiry Form</h3>
+
+            <p class="form-subtitle">
+                Fill in your details to connect with us on WhatsApp.
+            </p>
+
+
+            <div class="form-group">
+
+                <label for="studentName">
+                    Student Name *
+                </label>
+
+                <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your full name"
+                required
+                maxlength="70">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="studentClass">
+                    Current Class *
+                </label>
+
+                <select id="studentClass" required>
+
+                    <option value="">
+                        Select your class
+                    </option>
+
+                    <option value="+2 First Year Arts">
+                        +2 First Year Arts
+                    </option>
+
+                    <option value="+2 Second Year Arts">
+                        +2 Second Year Arts
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="subjects">
+                    Stream / Subjects *
+                </label>
+
+                <input
+                type="text"
+                id="subjects"
+                placeholder="Enter your subjects"
+                required
+                maxlength="150">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">
+                    Your Phone Number *
+                </label>
+
+                <input
+                type="tel"
+                id="phone"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[6-9][0-9]{9}"
+                maxlength="10"
+                inputmode="numeric"
+                required>
+
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+
+                Send Enquiry on WhatsApp →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     LOCATION & CONTACT
+=================================== -->
+
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                FIND US
+            </div>
+
+            <h2 class="section-title">
+                Visit Maximin Coaching Centre
+            </h2>
+
+            <p class="section-description">
+                Get in touch with us or visit our institute
+                in Daulasahi, Baripada.
+            </p>
+
+        </div>
+
+
+        <div class="location-grid">
+
+            <div class="contact-info">
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">⌖</div>
+
+                    <div>
+
+                        <h4>Our Location</h4>
+
+                        <p>
+                            Near Central Bank of India,
+                            Daulasahi, Baripada,
+                            Mayurbhanj, Odisha - 757001
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">☎</div>
+
+                    <div>
+
+                        <h4>Call / WhatsApp</h4>
+
+                        <p>
+                            <a href="tel:+917008196510">
+                                +91 7008196510
+                            </a>
+                        </p>
+
+                        <p>
+                            <a href="tel:+918093385497">
+                                +91 8093385497
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">◷</div>
+
+                    <div>
+
+                        <h4>Operating Hours</h4>
+
+                        <p>
+                            Daily: 8:30 AM – 9:00 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-card">
+
+                    <div class="contact-icon">f</div>
+
+                    <div>
+
+                        <h4>Facebook</h4>
+
+                        <p>
+                            <a
+                            href="https://www.facebook.com/p/Maximin-Coaching-Centre-61571050182252/"
+                            target="_blank"
+                            rel="noopener">
+
+                                Visit Our Facebook Page →
+
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="map-container">
+
+                <iframe
+
+                src="https://maps.google.com/maps?q=Maximin%20Coaching%20Centre%20Daulasahi%20Baripada%20Odisha%20757001&t=&z=16&ie=UTF8&iwloc=&output=embed"
+
+                loading="lazy"
+
+                referrerpolicy="no-referrer-when-downgrade"
+
+                title="Maximin Coaching Centre Location Map">
+
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     FINAL CTA
+=================================== -->
+
+<section class="final-cta">
+
+    <div class="container">
+
+        <h2>
+            Your +2 Arts Journey Starts Here.
+        </h2>
+
+        <p>
+            Connect with Maximin Coaching Centre
+            for admission and batch enquiries.
+        </p>
+
+        <a
+        href="https://wa.me/917008196510?text=Hello%20Maximin%20Coaching%20Centre,%20I%20would%20like%20to%20know%20about%20admissions."
+        target="_blank"
+        rel="noopener"
+        class="btn btn-whatsapp">
+
+            Enquire on WhatsApp →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     FOOTER
+=================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <h3>MAXIMIN COACHING CENTRE</h3>
+
+                <p>
+                    Quality academic guidance for +2 Arts
+                    students in Baripada, Odisha.
+
+                    Focused on conceptual understanding,
+                    supportive teaching and board exam preparation.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <div class="footer-links">
+
+                    <a href="#home">Home</a>
+
+                    <a href="#about">About Us</a>
+
+                    <a href="#courses">Courses</a>
+
+                    <a href="#faculty">Faculty</a>
+
+                    <a href="#reviews">Student Feedback</a>
+
+                    <a href="#contact">Contact</a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3>Contact Information</h3>
+
+                <div class="footer-links">
+
+                    <a href="tel:+917008196510">
+                        +91 7008196510
+                    </a>
+
+                    <a href="tel:+918093385497">
+                        +91 8093385497
+                    </a>
+
+                    <a href="#contact">
+                        Daulasahi, Baripada
+                    </a>
+
+                    <a
+                    href="https://www.facebook.com/p/Maximin-Coaching-Centre-61571050182252/"
+                    target="_blank"
+                    rel="noopener">
+
+                        Facebook Page
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            © <span id="year"></span>
+            Maximin Coaching Centre.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ===================================
+     FLOATING WHATSAPP BUTTON
+=================================== -->
+
+<a
+
+href="https://wa.me/917008196510?text=Hello%20Maximin%20Coaching%20Centre,%20I%20would%20like%20to%20enquire."
+
+target="_blank"
+
+rel="noopener"
+
+class="floating-whatsapp"
+
+aria-label="Chat with Maximin Coaching Centre on WhatsApp">
+
+    ☎
+
+</a>
+
+
+<!-- ===================================
+     JAVASCRIPT
+=================================== -->
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+
+/* CLOSE MOBILE MENU AFTER CLICK */
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+
+/* DYNAMIC COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+/* WHATSAPP ENQUIRY FORM */
+
+const whatsappForm = document.getElementById("whatsappForm");
+
+whatsappForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name =
+    document.getElementById("studentName").value.trim();
+
+    const studentClass =
+    document.getElementById("studentClass").value;
+
+    const subjects =
+    document.getElementById("subjects").value.trim();
+
+    const phone =
+    document.getElementById("phone").value.trim();
+
+
+    /* VALIDATION */
+
+    if (!name || !studentClass || !subjects || !phone) {
+
+        alert("Please complete all the required fields.");
+
+        return;
+
+    }
+
+    if (!/^[6-9][0-9]{9}$/.test(phone)) {
+
+        alert("Please enter a valid 10-digit Indian mobile number.");
+
+        return;
+
+    }
+
+
+    /* GENERATE WHATSAPP MESSAGE */
+
+    const message =
+
+`Hello Maximin Coaching Centre,
+
+I would like to enquire about admissions.
+
+Student Details:
+
+Name: ${name}
+
+Current Class: ${studentClass}
+
+Stream / Subjects: ${subjects}
+
+Contact Number: ${phone}
+
+Please share information regarding admission and batch timings.
+
+Thank you.`;
+
+
+    /* OPEN WHATSAPP */
+
+    const whatsappURL =
+
+    "https://wa.me/917008196510?text=" +
+    encodeURIComponent(message);
+
+
+    window.open(whatsappURL, "_blank", "noopener");
+
+});
+
+</script>
+
+</body>
+                  </html>
